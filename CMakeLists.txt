@@ -6,4 +6,7 @@ set(CMAKE_C_STANDARD 11)
 add_executable(untitled1 main.c
         main2.c
         main3.c
-        main4.c)
+        main4.c
+        main5.c
+        main6.c
+        main7.c)
